@@ -20,7 +20,7 @@ public class Contestadora{
   /**
    * Constructor de una contestadora con capacidad definida.
    * Mientras numero_mensajes no sea positivo, imprime un aviso
-   * y se solicida otro valor.
+   * y se solicita otro valor.
    * @param numero_mensajes Entero positivo con la capacidad de mensajes.
   */
   public Contestadora(int numero_mensajes){
@@ -35,9 +35,9 @@ public class Contestadora{
 
   /**
    * Metodo para agregar un mensaje a la contestadora.
-   * El mensaje se guarda en la primera posisicion vacia o donde un mensaje fue escuchado
+   * El mensaje se guarda en la primera posicion vacia o donde un mensaje fue escuchado
    * Si no hay espacio, imprime "La Contestadora está llena!".
-   * @param m Objeto Mensaje que se agregarrá.
+   * @param m Objeto Mensaje que se agregará.
   */
   public void agregarMensaje(Mensaje m){
     int i = 0;
@@ -70,7 +70,7 @@ public class Contestadora{
 
   /**
    * Metodo para escuchar todos los mensajes sin escuchar.
-   * Si no hay mensajes sin escuchar, imprime "No hay mansajes.".
+   * Si no hay mensajes sin escuchar, imprime "No hay mensajes".
   */
   public void escucharMensajes(){
     int count = 0;
@@ -108,6 +108,7 @@ public class Contestadora{
   /**
    * Metodo principal. Crea una contestadora y muestra las opciones.
    * hasta que el usuario elige la opcion 4 (Salir).
+   * @param args No se utilizan
   */
   public static void main(String[] args){
     Contestadora contestadora = new Contestadora();

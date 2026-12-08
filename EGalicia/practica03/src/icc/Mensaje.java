@@ -6,16 +6,16 @@ import java.util.Scanner;
  * @version 1a edicion
 */
 public class Mensaje{
-  String mensaje;
+  String contenido;
   boolean escuchado;
 
   /**
    * Constructor de un mensaje con parametros.
    * El mensaje se crea como no escuchado.
-   * @param mensaje Cadena con el texto del mensaje.
+   * @param contenido Cadena con el texto del mensaje.
   */
   public Mensaje(String mensaje){
-    this.mensaje = mensaje;
+    this.contenido = mensaje;
     escuchado = false;
   }
 
@@ -27,7 +27,7 @@ public class Mensaje{
   public Mensaje(){
     Scanner in = new Scanner(System.in);
     System.out.print("\nIntroduce Mensaje --> ");
-    mensaje = in.nextLine();
+    contenido = in.nextLine();
     escuchado = false;
     System.out.println();
   }
@@ -37,7 +37,7 @@ public class Mensaje{
    * @return cadena con el texto del mensaje.
   */
   public String obtenerMensaje(){
-    return mensaje;
+    return contenido;
   }
 
   /**
@@ -50,10 +50,10 @@ public class Mensaje{
 
   /**
    * Asigna un nuevo texto al mensaje
-   * @param new_mesaje Cadena que se asigna como nuevo texto del mensaje.
+   * @param new_mensaje Cadena que se asigna como nuevo texto del mensaje.
   */
   public void cambiarMensaje(String new_mensaje){
-    mensaje = new_mensaje;
+    contenido = new_mensaje;
   }
   
   /**
@@ -71,7 +71,7 @@ public class Mensaje{
   */
   public String escuchar(){
     escuchado = true;
-    return mensaje;
+    return contenido;
   }
 
   /**
